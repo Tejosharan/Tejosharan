@@ -1,16 +1,24 @@
 ## Hi there 👋
 
-<!--
-**Tejosharan/Tejosharan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!--# Hi, I'm Tejo Sharan 👋
 
-Here are some ideas to get you started:
+🎓 B.Tech Computer Science | Hindustan Institute of Technology, Chennai
+💼 Full Stack Developer & AI Engineer
+📍 Chennai, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+React | Node.js | Python | MongoDB | REST APIs | TensorFlow
+
+## 🚀 Featured Projects
+- [MERN Blog Platform](link) — Full stack blog with JWT auth
+- [COVID Vaccine Booking](link) — CoWIN-style slot booking system
+- [AI Toolkit](link) — Sentiment analysis, health & price prediction
+- [REST API](link) — Node.js + Express + MongoDB with admin roles
+- [Next.js Portfolio](link) — Personal developer portfolio
+
+## 📫 Contact
+- Email: tejosharan2003@gmail.com
+- LinkedIn: linkedin.com/in/tejosharan
+
+
+
