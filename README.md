@@ -1,6 +1,4 @@
-## Hi there 👋
-
-<!--# Hi, I'm Tejo Sharan 👋
+## Hi, I'm Tejo Sharan 👋
 
 🎓 B.Tech Computer Science | Hindustan Institute of Technology, Chennai
 💼 Full Stack Developer & AI Engineer
